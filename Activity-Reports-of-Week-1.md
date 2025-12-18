@@ -33,7 +33,7 @@
 
 ## Ongoing Tasks:
 
-Docker and CI/CD research by @fatmadoraneyFbu _(In Progress)_.
+Docker and CI/CD research by **@fatmadoraneyFbu** _(In Progress)_.
 
 ## Communication 
 Team communication is **strictly**   moved to GitHub Discussions and Issue comments to comply with project requirements.
