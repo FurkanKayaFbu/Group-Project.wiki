@@ -18,11 +18,39 @@ It’s basically a guide describing how our containers work and communicate with
 - **Database:** We are using **PostgreSQL** because it’s stable and fits well with relational data.  
 - **Isolation:** The app and the database must run in separate containers for **security and easier management**.  
 
-
-
-
-
 ---
+
+
+
+
+
+## Technical Details
+### C++ Container
+This container is developed by **@UmutTopatan**.
+It includes the main application logic, manages CRUD operations, and connects to the PostgreSQL DB using libpqxx.
+
+## PostgreSQL Container
+Managed by **@fatmadoraneyFbu**.
+It stores all student data and uses Docker volumes to persist records even after container restarts.
+
+Communication
+The app connects to the database using the service name **db (port 5432)**.
+
+Both containers are attached to the same custom network called app-network.
+
+## Notes & Future Plans
+Add environment variables for credentials instead of hardcoding them.
+
+Write a docker-compose.yml file to automate container building and linking.
+
+Improve error handling (for example, when the DB container isn’t ready).
+
+Maybe add new features like sorting or exporting student lists in future updates.
+
+
+
+
+
 
 ## 2. System Architecture
 
