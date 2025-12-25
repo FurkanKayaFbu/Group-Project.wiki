@@ -1,7 +1,7 @@
-# Database Connector
+# From C++ Developer
 
-I have created the DatabaseManager class skeleton.
+1. I have created the DatabaseManager class skeleton.
 
-1. Purpose: Encapsulates all PostgreSQL connection logic.
+2. Purpose: Encapsulates all PostgreSQL connection logic.
 
-2. Benefit: Other parts of the app can simply call db.connect() without worrying about connection strings or socket errors.
+3. Benefit: Other parts of the app can simply call db.connect() without worrying about connection strings or socket errors.
