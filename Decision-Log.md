@@ -67,3 +67,34 @@ Research phase completed by @fatmadoraneyFbu and merged into the project.
 You can copy and paste this directly into your GitHub Wiki! If you need any further changes, just let me know!
 
 
+## Week-3 Decisions
+
+[Date: Dec 31, 2025]
+
+### 1. Database Library Integration (libpqxx)
+**Rationale:** libpqxx was officially integrated to handle PostgreSQL connections. It was decided to use standard connection strings for flexibility across different environments.
+
+**Status:** *Approved & Implemented*
+
+### 2. CRUD Operation Workflow
+**Rationale:** To ensure data integrity, the student insertion (Create) logic includes manual verification steps before finalizing the transaction in the database.
+
+**Status:** *Approved*
+
+### 3. Git Flow & Pull Request Strategy
+**Rationale:** After merging the initial large feature, the team decided to follow a strict "one feature per PR" rule for the remaining tasks to facilitate better code reviews and CI/CD testing.
+
+**Status:** *In Progress*
+
+### 4. Persistence with Docker Volumes
+**Rationale:** It was decided to map the PostgreSQL data directory to a local volume to prevent data loss during container restarts or updates.
+
+**Status:** *Approved*
+
+### 5. Consolidation of Initial Feature Set
+**Decision:** It was decided to merge the initial core database operations (Database Connection, Student Create, Read, Update, and Delete operations) into a single comprehensive Pull Request (PR).
+
+**Rationale:** This approach ensured that the core system architecture was fully functional and verified as a single unit before moving on to the CI/CD and DevOps integration phase. 
+
+**Status:** *Completed and Merged*
+
