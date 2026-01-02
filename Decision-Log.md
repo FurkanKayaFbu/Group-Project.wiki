@@ -84,7 +84,7 @@ You can copy and paste this directly into your GitHub Wiki! If you need any furt
 ### 3. Git Flow & Pull Request Strategy
 **Rationale:** After merging the initial large feature, the team decided to follow a strict "one feature per PR" rule for the remaining tasks to facilitate better code reviews and CI/CD testing.
 
-**Status:** *In Progress*
+**Status:** *Done*
 
 ### 4. Persistence with Docker Volumes
 **Rationale:** It was decided to map the PostgreSQL data directory to a local volume to prevent data loss during container restarts or updates.
