@@ -1,21 +1,30 @@
-# Week 3 Meeting Notes
 
- ## [Date: 29.12.2025] 
+# WEEK 3 MEETING
 
-Agenda Transition to C++ development and Database integration.
+**[DATE: DECEMBER 29, 2025]**
 
-## Summary of Discussions 
+### Attendees
+* **@FurkanKayaFbu** (Student 1 - Project Manager)
+* **@fatmadoraneyFbu** (Student 2 - Docker & DevOps Engineer)
+* **@UmutTopatan** (Student 3 - C++ Developer)
 
-İn this Meeting our team finalized the roadmap for the Student Information System's core logic. We focused on how the C++ application will communicate with the PostgreSQL container.
+### Agenda
+1. Transitioning to core C++ development and PostgreSQL database integration.
+2. Setting up the CI/CD pipeline for automated builds.
+3. Defining the communication layer between the application and database.
 
-## Key Decisions
+### Summary of Discussions & Decisions
+* **Architecture:** Confirmed the logic for how the C++ application will communicate with the PostgreSQL container using the `libpqxx` driver.
+* **CI/CD Integration:** Decided to implement GitHub Actions immediately to catch build errors early in the development cycle.
+* **Coding Standards:** Agreed on following Modern C++ standards (C++11 or higher) and ensuring all functions have proper exception handling and logging.
+* **Database Access:** Formally selected `libpqxx` as the primary driver for all database transactions to ensure stable performance.
 
-**CI/CD Integration**: Decided to implement GitHub Actions immediately to catch build errors early.
+### Task Status & Distribution
+* **@fatmadoraneyFbu:** Responsible for the CI/CD pipeline setup and ensuring Docker Hub image synchronization.
+* **@UmutTopatan:** Implement the core CRUD operations and the database connection layer.
+* **@FurkanKayaFbu:** Manage the Project Board, perform code reviews, and maintain technical documentation.
 
-**Coding Standards**: Agreed on following Modern C++ standards and ensuring all functions have proper error handling.
+**[DEADLINE: JANUARY 2, 2026]**
 
-**Database Access**: Confirmed that libpqxx will be the primary driver for all database transactions.
+**Meetings Link:** https://github.com/FurkanKayaFbu/Group-Project/discussions/32
 
- ### Task Status 
-
-All members have been notified of their specific responsibilities via GitHub Discussions, and the Project Board has been updated accordingly.
