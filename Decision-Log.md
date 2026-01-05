@@ -98,3 +98,30 @@ You can copy and paste this directly into your GitHub Wiki! If you need any furt
 
 **Status:** *Completed and Merged*
 
+
+
+## Week-4 Decisions
+
+**[Date: Jan 5, 2026]**
+
+### 1. Project Documentation Standards
+* **Decision:** We decided to split the documentation into four mandatory files: README.md (Overview), INSTALL.md (Technical Setup), MANUAL.md (Usage Guide), and CONTRIBUTING.md (Workflow Standards).
+* **Rationale:** To meet university submission standards and ensure that a user who has never seen the code can install and run it without help.
+* **Status:** Completed by @FurkanKayaFbu.
+
+### 2. Semantic Versioning and Final Release
+* **Decision:** Agreed on using the `v1.0` tag for our official release.
+* **Rationale:** To freeze the code at its most stable state for grading and to differentiate the final product from intermediate development builds.
+* **Status:** In Progress (Scheduled for Jan 9).
+
+
+### 3. Code Freeze and Integration Testing
+* **Decision:** A strict code freeze was implemented starting Wednesday to focus solely on final integrated testing.
+* **Rationale:** To prevent last-minute bugs from affecting the final demo and to ensure 100% stability.
+* **Status:** Approved.
+
+### 4. MIT Licensing
+* **Decision:** Officially adopted the MIT License for the repository.
+* **Rationale:** To comply with professional open-source software practices and repository requirements.
+* **Status:** Implemented.
+
