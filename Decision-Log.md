@@ -125,3 +125,8 @@ You can copy and paste this directly into your GitHub Wiki! If you need any furt
 * **Rationale:** To comply with professional open-source software practices and repository requirements.
 * **Status:** Implemented.
 
+### 5. Final Code Alignment and Collaborative Review
+* **Decision:** Conducted a physical team meeting at the university library to perform a final synchronized code review and documentation alignment.
+* **Rationale:** To ensure all deliverables (code, docker config, and documentation) strictly follow the instructor's latest guidelines and to verify cross-container communication in a collaborative environment.
+* **Status:** Completed 
+
