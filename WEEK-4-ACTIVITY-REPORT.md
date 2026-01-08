@@ -23,5 +23,6 @@ This week, the primary focus was on project finalization, documentation synchron
 * **Peer Review:** Actively participated in reviewing documentation PRs to maintain high project quality.
 
 ## Ongoing Tasks
-* **Final Presentation:** Development of the PowerPoint slide deck for the project demo.
-* **Project Submission:** Performing the final merge from `develop` to `main` for the grading deadline.
+_None_
+
+PROJECT HAS BEEN FİNİSHED
